@@ -1,0 +1,13 @@
+kpi,definition,pillar
+On-time / late rate,Share of PO x SKU lines whose quantity-weighted receipt lead time (GRC date minus PO date) exceeds the median for that SKU section. ~47% is normal by construction; compare vendors against each other.,Delivery
+Severely-late rate,Share of lines above the 75th percentile lead time for the section,Delivery
+Lead-time variability (CV),Standard deviation of lead days / mean lead days; high = unpredictable,Delivery
+Short-ship rate,Cancelled qty / ordered qty on lines that received something. Proxy for short supply; includes some admin cancellations,Fulfillment
+Full-cancel line rate,"Share of PO lines fully cancelled. Informational only: cancellations come in admin clean-up waves, not scored",Info
+Return index,Vendor return rate (Rs) / the return rate expected from its category mix. 1.0 = platform average. Proxy for quality; includes fit/size/courier returns,Quality
+GRN vs PO price variance,Value-weighted (received rate - PO rate) / PO rate; positive = paid more than PO,Cost
+PO vs standard rate variance,Value-weighted (PO unit rate - item standard rate) / standard rate,Cost
+Revenue growth FY25-26,Net sales of the vendor SKUs in FY25-26 / FY24-25 - 1 (needs >= Rs 10 lakh base),Growth
+Est. lost sales,"Restock-gap proxy: excess days (gap beyond the SKU median interval, capped 90) x SKU average daily net sales; only gaps that contain a GRC receipt",Growth
+Composite score,"Weighted percentile score: Delivery 30%, Quality 25%, Fulfillment 15%, Cost 15%, Growth impact 15% (re-weighted if a pillar is missing)",Score
+Operational score,Composite without the Growth pillar; used when testing whether vendor performance explains growth,Score

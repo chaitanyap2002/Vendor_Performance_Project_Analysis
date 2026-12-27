@@ -1,0 +1,6 @@
+scenario,spearman_vs_base,top10_overlap
+Equal weights,0.9781157675894518,8.0
+No Fulfillment (caveat: partly admin cancels),0.9573257467994309,9.0
+No Quality (return proxy),0.8555640660903817,6.0
+Delivery-heavy (50/15/10/10/15),0.940037203195098,8.0
+"2,000 random weight sets (median spearman)",0.8830287777656198,

@@ -1,0 +1,14 @@
+step,detail,rows,value_rs
+vendor_master,records loaded (identical in Vendor_Master.xlsx and vendorList.xlsx),2493,
+item_master,duplicate BARCODEs removed (kept non-extinct / latest),6,
+po_lines,grand-total row at bottom removed (would double-count spend),1,1332778716.45
+po_lines,lines kept (all divisions; scope filter applied in SQL),98119,1332778716.45
+po_lines,"lines with unit_rate <= 0 (kept, excluded from price KPIs)",31,
+po_lines,PO_NO+SKU pairs appearing on more than one line (kept; aggregated at PO-SKU level),441,
+grc_lines,grand-total row at bottom removed,1,836842997.91
+grc_lines,exact duplicate lines removed (all columns identical),24,72873.8
+grc_lines,lines kept,121605,836770124.1100001
+sales,transaction rows loaded (Jul-2023 to Nov-2026),992777,2718700061.0099998
+sales,gross sales value,827239,3277952203.27
+sales,returns value,165538,-559252142.26
+sales,"rows where sign disagrees with txn type (kept, informational)",1,

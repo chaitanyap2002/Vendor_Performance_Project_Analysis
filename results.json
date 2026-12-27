@@ -1,0 +1,195 @@
+{
+ "median_composite": 48.9375,
+ "sensitivity": [
+  {
+   "scenario": "Equal weights",
+   "spearman_vs_base": 0.9781157675894518,
+   "top10_overlap": 8.0
+  },
+  {
+   "scenario": "No Fulfillment (caveat: partly admin cancels)",
+   "spearman_vs_base": 0.9573257467994309,
+   "top10_overlap": 9.0
+  },
+  {
+   "scenario": "No Quality (return proxy)",
+   "spearman_vs_base": 0.8555640660903817,
+   "top10_overlap": 6.0
+  },
+  {
+   "scenario": "Delivery-heavy (50/15/10/10/15)",
+   "spearman_vs_base": 0.940037203195098,
+   "top10_overlap": 8.0
+  },
+  {
+   "scenario": "2,000 random weight sets (median spearman)",
+   "spearman_vs_base": 0.8830287777656198,
+   "top10_overlap": NaN
+  }
+ ],
+ "kmeans_ari_vs_segments": 0.12788455015070896,
+ "concentration": {
+  "vendors_with_fg_receipts": 240,
+  "top1_spend": 0.2592243017256482,
+  "top3_spend": 0.5246954882592617,
+  "top5_spend": 0.656959352910908,
+  "top10_spend": 0.8164038493244985,
+  "hhi_spend": 1193.2364967192877,
+  "top1_rev": 0.2594599402829734,
+  "top3_rev": 0.6208685914625824,
+  "top5_rev": 0.7345154143632244,
+  "top10_rev": 0.8839098889028875,
+  "hhi_rev": 1531.7483641945232,
+  "vendors_for_80pct_rev": 7,
+  "related_group_vendors_in_fg": 5,
+  "related_group_spend_share": 0.44652192886679387,
+  "related_group_rev_share": 0.3595579656278219,
+  "related_group_names": [
+   "Vendor 1434",
+   "Vendor 2141",
+   "Vendor 1965",
+   "Vendor 0492",
+   "Vendor 1435"
+  ],
+  "single_source_sku_share": 0.908826804822544,
+  "single_source_rev_share_of_total_net": 0.28017232228884636
+ },
+ "coverage": {
+  "net_sales_total": 2718700061.0099998,
+  "rev_share_ITEM_MASTER": 0.7935030610138589,
+  "rev_share_PO_FALLBACK": 0.015569360466441064,
+  "rev_share_UNMAPPED": 0.19092757851970005,
+  "scored_vendor_rev_share": 0.7946926954558424,
+  "scored_vendor_spend_share": 0.9536045675176678,
+  "scored_vendors": 38,
+  "fg_vendors": 253
+ },
+ "tests": {
+  "n_vendors_growth_test": 25,
+  "vendor_level_correlations": [
+   {
+    "metric": "Late-delivery rate in FY24-25 (lagged)",
+    "n": 20,
+    "spearman_rho_vs_FY25-26_growth": -0.21804511278195485,
+    "p_value": 0.35573636611773696
+   },
+   {
+    "metric": "Late-delivery rate",
+    "n": 25,
+    "spearman_rho_vs_FY25-26_growth": -0.09153846153846153,
+    "p_value": 0.6634348089960707
+   },
+   {
+    "metric": "Severely-late rate",
+    "n": 25,
+    "spearman_rho_vs_FY25-26_growth": -0.3538461538461538,
+    "p_value": 0.08268751738668596
+   },
+   {
+    "metric": "Lead-time variability (CV)",
+    "n": 25,
+    "spearman_rho_vs_FY25-26_growth": 0.34076923076923077,
+    "p_value": 0.09552706065583515
+   },
+   {
+    "metric": "Return index (category adjusted)",
+    "n": 25,
+    "spearman_rho_vs_FY25-26_growth": 0.19538461538461538,
+    "p_value": 0.34928733392328
+   },
+   {
+    "metric": "Short-ship rate",
+    "n": 25,
+    "spearman_rho_vs_FY25-26_growth": 0.049999999999999996,
+    "p_value": 0.8123859961085288
+   },
+   {
+    "metric": "Est. lost-sales rate",
+    "n": 25,
+    "spearman_rho_vs_FY25-26_growth": -0.23081362227310764,
+    "p_value": 0.26697461319260596
+   },
+   {
+    "metric": "Operational score (no growth component)",
+    "n": 25,
+    "spearman_rho_vs_FY25-26_growth": 0.08924793394560161,
+    "p_value": 0.6713891727991295
+   }
+  ],
+  "ols": {
+   "n": 25,
+   "r2": 0.0822874878070129,
+   "coef": {
+    "const": 0.023705863990713807,
+    "late_rate": -0.4680921089345218,
+    "return_index": 0.402194909513307,
+    "ln_rev": -0.019904704512815816
+   },
+   "p": {
+    "const": 0.9913489990162415,
+    "late_rate": 0.4266360219880637,
+    "return_index": 0.42336735317261454,
+    "ln_rev": 0.8876782031374503
+   }
+  },
+  "restock_gap_late_share": {
+   "late_share_in_restock_gaps": 0.6316223799306816,
+   "baseline_late_share_all_lines": 0.48813835435120945,
+   "baseline_late_share_restock_pos": 0.466724641882262,
+   "baseline_restock_lines": 41397,
+   "n_gaps": 6059,
+   "p_value": 1.174526675878153e-146
+  },
+  "gap_length_late_vs_ontime": {
+   "median_excess_gap_days_late": 37.0,
+   "median_excess_gap_days_ontime": 36.0,
+   "mannwhitney_p": 0.4111759803577416
+  },
+  "lead_excess_vs_gap_excess": {
+   "spearman": 0.018105555723882956,
+   "p": 0.15878977042232925,
+   "n": 6059
+  }
+ },
+ "params": {
+  "min_received_lines": 30,
+  "min_gross_sales_rs": 500000,
+  "min_growth_base_rs": 1000000,
+  "weights": {
+   "Delivery": 0.3,
+   "Quality": 0.25,
+   "Fulfillment": 0.15,
+   "Cost": 0.15,
+   "Growth": 0.15
+  }
+ },
+ "lost_sales_by_fy": [
+  {
+   "fy": "FY23-24",
+   "lost": 15478179.11605034,
+   "lost_late": 10542253.048308482,
+   "gaps": 1221
+  },
+  {
+   "fy": "FY24-25",
+   "lost": 29243174.98891561,
+   "lost_late": 23088262.14421324,
+   "gaps": 2226
+  },
+  {
+   "fy": "FY25-26",
+   "lost": 32736126.046623275,
+   "lost_late": 16761562.902260195,
+   "gaps": 1690
+  },
+  {
+   "fy": "FY26-27",
+   "lost": 19859128.392257836,
+   "lost_late": 10968618.393505909,
+   "gaps": 933
+  }
+ ],
+ "lost_sales_total": 97316608.54384707,
+ "lost_sales_late_total": 61360696.48828783,
+ "excess_returns_all_scored_rs": 46459691.00599096
+}
